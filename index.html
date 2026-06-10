@@ -46,7 +46,6 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
 @keyframes wave{0%,100%{height:4px}50%{height:var(--wh)}}
 @keyframes progress{0%{width:0%}100%{width:100%}}
 @keyframes rain{to{transform:translateY(110vh) rotate(360deg);opacity:0}}
-@keyframes fadeup{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
 
 #main-screen{opacity:0;pointer-events:none;transition:opacity 1.2s ease;}
 #main-screen.show{opacity:1;pointer-events:all;}
@@ -139,7 +138,6 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
   color:#ff9a9e;padding:12px 28px;border-radius:40px;cursor:pointer;
   font-size:12px;letter-spacing:2px;margin-top:1rem;font-family:'Montserrat',sans-serif;
 }
-
 .heart-rain{position:fixed;pointer-events:none;inset:0;z-index:200;display:none;}
 .h-drop{position:absolute;top:-20px;font-size:16px;animation:rain 4s linear forwards;}
 
@@ -152,7 +150,6 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
 </head>
 <body>
 
-<!-- ENVELOPE SCREEN -->
 <div id="envelope-screen">
   <div class="env-wrap" onclick="openEnvelope()">
     <div class="envelope">
@@ -160,7 +157,7 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
       <div class="env-body-left"></div>
       <div class="env-body-right"></div>
       <div class="letter" id="letter">
-        <p>My dearest Priya,<br><br>I have something special to show you. Something I made just for you, with all my heart...</p>
+        <p>My dearest GIRL_NAME,<br><br>I have something special to show you. Something I made just for you, with all my heart...</p>
       </div>
       <div class="env-heart">💌</div>
     </div>
@@ -168,14 +165,13 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
   <p class="click-hint">tap to open</p>
 </div>
 
-<!-- MAIN SCREEN -->
 <div id="main-screen">
   <div class="stars" id="stars"></div>
 
   <div class="hero">
     <div class="roses">🌹 🌹 🌹</div>
     <p class="for-label">a surprise for</p>
-    <h1 class="hero-name">Priya</h1>  <!-- ✏️ CHANGE NAME -->
+    <h1 class="hero-name">GIRL_NAME</h1>
     <p class="hero-subtitle">you are my everything</p>
     <p class="scroll-hint">↓ scroll down ↓</p>
   </div>
@@ -184,15 +180,13 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
     <p class="section-title">✦ a message from the heart ✦</p>
     <div class="reveal-card">
       <div class="quote-mark">"</div>
-      <!-- ✏️ CHANGE MESSAGE -->
-      <p class="message-text">Every morning I wake up grateful that you're in my life. You are the reason I smile without reason, the person who makes even ordinary days feel magical. I wrote this page just to remind you — you are deeply, completely, endlessly loved.</p>
+      <p class="message-text">LOVE_MESSAGE</p>
     </div>
   </div>
 
   <div class="section">
     <p class="section-title">✦ our memories ✦</p>
     <div class="photos-section">
-      <!-- ✏️ REPLACE photo-num divs with <img src="photo1.jpg"> -->
       <div class="photo-card big">
         <div class="photo-num">📸</div>
         <p>your favourite photo here</p>
@@ -212,16 +206,15 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
   <div class="section">
     <p class="section-title">✦ our story ✦</p>
     <div class="timeline">
-      <!-- ✏️ CHANGE DATES & TEXT -->
       <div class="tl-item">
         <div class="tl-dot"></div>
-        <p class="tl-date">Jan 14, 2023</p>
-        <p class="tl-text">The day we first met. I didn't know it then, but that was the best day of my life. 🌟</p>
+        <p class="tl-date">DATE_1</p>
+        <p class="tl-text">STORY_1</p>
       </div>
       <div class="tl-item">
         <div class="tl-dot"></div>
-        <p class="tl-date">Feb 14, 2023</p>
-        <p class="tl-text">Our first date. You wore that blue dress and I completely forgot how to speak. 😅💕</p>
+        <p class="tl-date">DATE_2</p>
+        <p class="tl-text">STORY_2</p>
       </div>
       <div class="tl-item">
         <div class="tl-dot"></div>
@@ -246,9 +239,8 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
     <div class="music-player">
       <div class="album-art">🎵</div>
       <div class="track-info">
-        <!-- ✏️ CHANGE SONG NAME & ARTIST -->
-        <p class="track-title">Perfect</p>
-        <p class="track-artist">Ed Sheeran · Our Song 💕</p>
+        <p class="track-title">SONG_NAME</p>
+        <p class="track-artist">ARTIST_NAME · Our Song 💕</p>
         <div class="progress"><div class="progress-fill"></div></div>
       </div>
       <div class="waveform" id="wv"></div>
@@ -258,7 +250,7 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
   <div class="final-section">
     <div class="final-hearts">💕 💖 💕</div>
     <p style="font-size:13px;color:#666;letter-spacing:2px;margin-bottom:0.5rem;">with all my love,</p>
-    <p class="final-name">Rahul 💌</p>  <!-- ✏️ CHANGE SENDER NAME -->
+    <p class="final-name">BOY_NAME 💌</p>
     <br>
     <button class="surprise-btn" onclick="triggerHearts()">tap for a surprise 🎉</button>
   </div>
@@ -300,8 +292,7 @@ body{background:#0a0a0a;color:#fff;font-family:'Montserrat',sans-serif;overflow-
     }, 1200);
   }
 
-  // ✏️ CHANGE THIS DATE to when they started dating
-  const startDate = new Date('2023-01-14T00:00:00');
+  const startDate = new Date('START_DATE');
 
   function updateTimer() {
     const diff = Date.now() - startDate;
